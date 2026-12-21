@@ -21,7 +21,13 @@ def load(path: Path = ROOT / "topics" / "topics.toml") -> dict[str, dict]:
 
 
 def _pattern(phrase: str) -> re.Pattern:
-    return re.compile(r"(?<![a-z0-9])" + re.escape(phrase.lower()) + r"(?![a-z0-9])")
+    # Allow optional plural suffix ("s" or "es") after the phrase while still matching whole words
+    return re.compile(
+        r"(?<![a-z0-9])"
+        + re.escape(phrase.lower())
+        + r"(?:es|s)?"
+        + r"(?![a-z0-9])"
+    )
 
 
 def match(title: str, topics: dict[str, dict]) -> list[str]:

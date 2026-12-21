@@ -13,6 +13,17 @@ class Matching(unittest.TestCase):
     def test_whole_words_only(self):
         self.assertNotIn("crypto-fintech", topics.match("An Act relative to cryptography standards", TOPICS))
 
+    def test_s_plurals(self):
+        self.assertIn("surveillance", topics.match("An Act regulating drones", TOPICS))
+        title = "An Act relative to the safety of autonomous vehicles"
+        self.assertIn("autonomous-vehicles", topics.match(title, TOPICS))
+
+    def test_es_plural(self):
+        self.assertIn("cybersecurity", topics.match("An Act reporting data breaches", TOPICS))
+
+    def test_plural_prefix_is_not_a_word(self):
+        self.assertNotIn("crypto-fintech", topics.match("An Act regulating cryptosystems", TOPICS))
+
     def test_several_topics(self):
         found = topics.match("An Act protecting biometric privacy and location data", TOPICS)
         self.assertIn("biometrics", found)

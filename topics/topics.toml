@@ -1,5 +1,6 @@
 # Topic tags. A bill whose title matches any `match` phrase (case-insensitive, whole words) becomes a
 # CANDIDATE for that topic. A person confirms or rejects every candidate in data/<court>/review.toml.
+# Whole phrases also match plurals formed by adding "s" or "es" to the last word.
 # `exclude` phrases stop a match (for example "data" in a non-tech sense).
 # Change the phrases here; never hand-edit bills.json.
 

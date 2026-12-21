@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "court": 194,
- "documents_scanned": 11971,
+ "documents_scanned": 12231,
  "bills": [
   {
    "bill": "H75",
@@ -392,6 +392,48 @@
    ],
    "topics": [
     "broadband"
+   ],
+   "review": "candidate",
+   "summary": null
+  },
+  {
+   "bill": "H93",
+   "docket": "HD707",
+   "court": 194,
+   "title": "An Act relative to protecting sensitive information from security breaches",
+   "url": "https://malegislature.gov/Bills/194/H93",
+   "primary_sponsor": "Tram T. Nguyen",
+   "cosponsor_count": 1,
+   "filed": "2025-02-27",
+   "last_action": {
+    "date": "2025-07-21",
+    "branch": "House",
+    "action": "Bill reported favorably by committee and referred to the committee on House Ways and Means"
+   },
+   "history": [
+    {
+     "date": "2025-02-27",
+     "branch": "House",
+     "action": "Referred to the committee on Advanced Information Technology, the Internet and Cybersecurity"
+    },
+    {
+     "date": "2025-02-27",
+     "branch": "Senate",
+     "action": "Senate concurred"
+    },
+    {
+     "date": "2025-03-24",
+     "branch": "Joint",
+     "action": "Hearing scheduled for 04/09/2025 from 01:00 PM-05:00 PM in A-1"
+    },
+    {
+     "date": "2025-07-21",
+     "branch": "House",
+     "action": "Bill reported favorably by committee and referred to the committee on House Ways and Means"
+    }
+   ],
+   "topics": [
+    "cybersecurity"
    ],
    "review": "candidate",
    "summary": null
@@ -1451,6 +1493,48 @@
    "summary": null
   },
   {
+   "bill": "H1280",
+   "docket": "HD2268",
+   "court": 194,
+   "title": "An Act regulating insurance coverage for testing and deployment of autonomous vehicles and establishing school zone safety protocol",
+   "url": "https://malegislature.gov/Bills/194/H1280",
+   "primary_sponsor": "Francisco E. Paulino",
+   "cosponsor_count": 1,
+   "filed": "2025-02-27",
+   "last_action": {
+    "date": "2025-12-01",
+    "branch": "House",
+    "action": "Accompanied a study order, see H4777"
+   },
+   "history": [
+    {
+     "date": "2025-02-27",
+     "branch": "House",
+     "action": "Referred to the committee on Financial Services"
+    },
+    {
+     "date": "2025-02-27",
+     "branch": "Senate",
+     "action": "Senate concurred"
+    },
+    {
+     "date": "2025-05-20",
+     "branch": "Joint",
+     "action": "Hearing scheduled for 05/27/2025 from 10:30 AM-01:00 PM in A-2"
+    },
+    {
+     "date": "2025-12-01",
+     "branch": "House",
+     "action": "Accompanied a study order, see H4777"
+    }
+   ],
+   "topics": [
+    "autonomous-vehicles"
+   ],
+   "review": "candidate",
+   "summary": null
+  },
+  {
    "bill": "H1564",
    "docket": "HD2226",
    "court": 194,
@@ -1691,6 +1775,53 @@
    ],
    "topics": [
     "kids-online"
+   ],
+   "review": "candidate",
+   "summary": null
+  },
+  {
+   "bill": "H1855",
+   "docket": "HD2379",
+   "court": 194,
+   "title": "An Act for uniform fiduciary access to digital assets",
+   "url": "https://malegislature.gov/Bills/194/H1855",
+   "primary_sponsor": "Jay D. Livingstone",
+   "cosponsor_count": 1,
+   "filed": "2025-02-27",
+   "last_action": {
+    "date": "2025-10-23",
+    "branch": "House",
+    "action": "Accompanied a new draft, see H4639"
+   },
+   "history": [
+    {
+     "date": "2025-02-27",
+     "branch": "House",
+     "action": "Referred to the committee on The Judiciary"
+    },
+    {
+     "date": "2025-02-27",
+     "branch": "Senate",
+     "action": "Senate concurred"
+    },
+    {
+     "date": "2025-07-15",
+     "branch": "Joint",
+     "action": "Hearing rescheduled to 07/15/2025 from 01:00 PM-08:00 PM in A-2                                                                                                                      and Virtual<br> <span style=\"color: blue; font-style: italic;\">Hearing updated to New End Time</span>"
+    },
+    {
+     "date": "2025-10-20",
+     "branch": "Joint",
+     "action": "Hearing scheduled for 07/15/2025 from 01:00 PM-08:00 PM in A-2"
+    },
+    {
+     "date": "2025-10-23",
+     "branch": "House",
+     "action": "Accompanied a new draft, see H4639"
+    }
+   ],
+   "topics": [
+    "crypto-fintech"
    ],
    "review": "candidate",
    "summary": null
@@ -2741,6 +2872,137 @@
    "summary": null
   },
   {
+   "bill": "H3618",
+   "docket": "HD2215",
+   "court": 194,
+   "title": "An Act regulating the flight of unmanned aircraft/drones in the airspace over all early, elementary and secondary education facilities in the Commonwealth",
+   "url": "https://malegislature.gov/Bills/194/H3618",
+   "primary_sponsor": "Bruce J. Ayers",
+   "cosponsor_count": 2,
+   "filed": "2025-02-27",
+   "last_action": {
+    "date": "2026-02-05",
+    "branch": "House",
+    "action": "Accompanied a study order, see H5049"
+   },
+   "history": [
+    {
+     "date": "2025-02-27",
+     "branch": "House",
+     "action": "Referred to the committee on Transportation"
+    },
+    {
+     "date": "2025-02-27",
+     "branch": "Senate",
+     "action": "Senate concurred"
+    },
+    {
+     "date": "2025-07-10",
+     "branch": "Joint",
+     "action": "Hearing scheduled for 07/22/2025 from 11:00 AM-01:00 PM in B-1"
+    },
+    {
+     "date": "2026-02-05",
+     "branch": "House",
+     "action": "Accompanied a study order, see H5049"
+    }
+   ],
+   "topics": [
+    "surveillance"
+   ],
+   "review": "candidate",
+   "summary": null
+  },
+  {
+   "bill": "H3663",
+   "docket": "HD2818",
+   "court": 194,
+   "title": "An Act relative to the safe operation of drones in the Commonwealth",
+   "url": "https://malegislature.gov/Bills/194/H3663",
+   "primary_sponsor": "Brandy Fluker-Reid",
+   "cosponsor_count": 8,
+   "filed": "2025-02-27",
+   "last_action": {
+    "date": "2026-02-05",
+    "branch": "House",
+    "action": "Accompanied a study order, see H5049"
+   },
+   "history": [
+    {
+     "date": "2025-02-27",
+     "branch": "House",
+     "action": "Referred to the committee on Transportation"
+    },
+    {
+     "date": "2025-02-27",
+     "branch": "Senate",
+     "action": "Senate concurred"
+    },
+    {
+     "date": "2025-07-10",
+     "branch": "Joint",
+     "action": "Hearing scheduled for 07/22/2025 from 11:00 AM-01:00 PM in B-1"
+    },
+    {
+     "date": "2026-02-05",
+     "branch": "House",
+     "action": "Accompanied a study order, see H5049"
+    }
+   ],
+   "topics": [
+    "surveillance"
+   ],
+   "review": "candidate",
+   "summary": null
+  },
+  {
+   "bill": "H3669",
+   "docket": "HD1848",
+   "court": 194,
+   "title": "An Act relative to the safety of autonomous vehicles",
+   "url": "https://malegislature.gov/Bills/194/H3669",
+   "primary_sponsor": "Jessica Ann Giannino",
+   "cosponsor_count": 11,
+   "filed": "2025-02-27",
+   "last_action": {
+    "date": "2026-04-09",
+    "branch": "House",
+    "action": "Accompanied a study order, see H5328"
+   },
+   "history": [
+    {
+     "date": "2025-02-27",
+     "branch": "House",
+     "action": "Referred to the committee on Transportation"
+    },
+    {
+     "date": "2025-02-27",
+     "branch": "Senate",
+     "action": "Senate concurred"
+    },
+    {
+     "date": "2025-06-18",
+     "branch": "Joint",
+     "action": "Hearing rescheduled to 06/24/2025 from 01:00 PM-05:00 PM in A-2"
+    },
+    {
+     "date": "2025-09-18",
+     "branch": "House",
+     "action": "Reporting date extended to Wednesday, March 18, 2026"
+    },
+    {
+     "date": "2026-04-09",
+     "branch": "House",
+     "action": "Accompanied a study order, see H5328"
+    }
+   ],
+   "topics": [
+    "autonomous-vehicles"
+   ],
+   "review": "candidate",
+   "summary": null
+  },
+  {
    "bill": "H3749",
    "docket": "HD2542",
    "court": 194,
@@ -2825,6 +3087,48 @@
    ],
    "topics": [
     "privacy"
+   ],
+   "review": "candidate",
+   "summary": null
+  },
+  {
+   "bill": "H3800",
+   "docket": "HD3061",
+   "court": 194,
+   "title": "An Act regulating drones",
+   "url": "https://malegislature.gov/Bills/194/H3800",
+   "primary_sponsor": "Marcus S. Vaughn",
+   "cosponsor_count": 1,
+   "filed": "2025-02-27",
+   "last_action": {
+    "date": "2026-02-05",
+    "branch": "House",
+    "action": "Accompanied a study order, see H5049"
+   },
+   "history": [
+    {
+     "date": "2025-02-27",
+     "branch": "House",
+     "action": "Referred to the committee on Transportation"
+    },
+    {
+     "date": "2025-02-27",
+     "branch": "Senate",
+     "action": "Senate concurred"
+    },
+    {
+     "date": "2025-07-10",
+     "branch": "Joint",
+     "action": "Hearing scheduled for 07/22/2025 from 11:00 AM-01:00 PM in B-1"
+    },
+    {
+     "date": "2026-02-05",
+     "branch": "House",
+     "action": "Accompanied a study order, see H5049"
+    }
+   ],
+   "topics": [
+    "surveillance"
    ],
    "review": "candidate",
    "summary": null
@@ -3072,6 +3376,58 @@
    ],
    "topics": [
     "privacy"
+   ],
+   "review": "candidate",
+   "summary": null
+  },
+  {
+   "bill": "H4639",
+   "docket": null,
+   "court": 194,
+   "title": "An Act for uniform fiduciary access to digital assets",
+   "url": "https://malegislature.gov/Bills/194/H4639",
+   "primary_sponsor": "Joint Committee on the Judiciary",
+   "cosponsor_count": 2,
+   "filed": "2025-10-23",
+   "last_action": {
+    "date": "2025-11-17",
+    "branch": "House",
+    "action": "Read second and ordered to a third reading"
+   },
+   "history": [
+    {
+     "date": "2025-10-23",
+     "branch": "House",
+     "action": "Reported from the committee on The Judiciary"
+    },
+    {
+     "date": "2025-10-23",
+     "branch": "House",
+     "action": "New draft of H1855 and H1968"
+    },
+    {
+     "date": "2025-10-23",
+     "branch": "House",
+     "action": "Bill reported favorably by committee and referred to the committee on House Steering, Policy and Scheduling"
+    },
+    {
+     "date": "2025-11-17",
+     "branch": "House",
+     "action": "Committee reported that the matter be placed in the Orders of the Day for the next sitting"
+    },
+    {
+     "date": "2025-11-17",
+     "branch": "House",
+     "action": "Rules suspended"
+    },
+    {
+     "date": "2025-11-17",
+     "branch": "House",
+     "action": "Read second and ordered to a third reading"
+    }
+   ],
+   "topics": [
+    "crypto-fintech"
    ],
    "review": "candidate",
    "summary": null
@@ -4757,6 +5113,53 @@
    "summary": null
   },
   {
+   "bill": "S700",
+   "docket": "SD2147",
+   "court": 194,
+   "title": "An Act relative to the use of drones by insurance companies",
+   "url": "https://malegislature.gov/Bills/194/S700",
+   "primary_sponsor": "Brendan P. Crighton",
+   "cosponsor_count": 1,
+   "filed": "2025-02-27",
+   "last_action": {
+    "date": "2026-03-05",
+    "branch": "Senate",
+    "action": "Accompanied a study order, see S2989"
+   },
+   "history": [
+    {
+     "date": "2025-02-27",
+     "branch": "Senate",
+     "action": "Referred to the committee on Financial Services"
+    },
+    {
+     "date": "2025-02-27",
+     "branch": "House",
+     "action": "House concurred"
+    },
+    {
+     "date": "2025-09-05",
+     "branch": "Joint",
+     "action": "Hearing scheduled for 09/15/2025 from 10:30 AM-01:00 PM in A-1"
+    },
+    {
+     "date": "2026-02-12",
+     "branch": "Senate",
+     "action": "Reporting date extended to Monday March 2, 2026"
+    },
+    {
+     "date": "2026-03-05",
+     "branch": "Senate",
+     "action": "Accompanied a study order, see S2989"
+    }
+   ],
+   "topics": [
+    "surveillance"
+   ],
+   "review": "candidate",
+   "summary": null
+  },
+  {
    "bill": "S763",
    "docket": "SD945",
    "court": 194,
@@ -5044,6 +5447,53 @@
    ],
    "topics": [
     "privacy"
+   ],
+   "review": "candidate",
+   "summary": null
+  },
+  {
+   "bill": "S1110",
+   "docket": "SD2263",
+   "court": 194,
+   "title": "An Act clarifying the rights of fiduciaries to access digital assets",
+   "url": "https://malegislature.gov/Bills/194/S1110",
+   "primary_sponsor": "Barry R. Finegold",
+   "cosponsor_count": 1,
+   "filed": "2025-02-27",
+   "last_action": {
+    "date": "2026-01-29",
+    "branch": "Senate",
+    "action": "Bill reported favorably by committee and referred to the committee on Senate Ways and Means"
+   },
+   "history": [
+    {
+     "date": "2025-02-27",
+     "branch": "Senate",
+     "action": "Referred to the committee on The Judiciary"
+    },
+    {
+     "date": "2025-02-27",
+     "branch": "House",
+     "action": "House concurred"
+    },
+    {
+     "date": "2025-04-18",
+     "branch": "Joint",
+     "action": "Hearing scheduled for 04/22/2025 from 01:00 PM-05:00 PM in A-2"
+    },
+    {
+     "date": "2025-10-14",
+     "branch": "Joint",
+     "action": "Hearing scheduled for 04/22/2025 from 01:00 PM-05:00 PM in A-2"
+    },
+    {
+     "date": "2026-01-29",
+     "branch": "Senate",
+     "action": "Bill reported favorably by committee and referred to the committee on Senate Ways and Means"
+    }
+   ],
+   "topics": [
+    "crypto-fintech"
    ],
    "review": "candidate",
    "summary": null
@@ -5593,6 +6043,58 @@
    ],
    "topics": [
     "broadband"
+   ],
+   "review": "candidate",
+   "summary": null
+  },
+  {
+   "bill": "S2393",
+   "docket": "SD2531",
+   "court": 194,
+   "title": "An Act relative to the safety of autonomous vehicles",
+   "url": "https://malegislature.gov/Bills/194/S2393",
+   "primary_sponsor": "Paul R. Feeney",
+   "cosponsor_count": 4,
+   "filed": "2025-02-27",
+   "last_action": {
+    "date": "2026-07-31",
+    "branch": "Senate",
+    "action": "Accompanied a study order, see S3245"
+   },
+   "history": [
+    {
+     "date": "2025-02-27",
+     "branch": "Senate",
+     "action": "Referred to the committee on Transportation"
+    },
+    {
+     "date": "2025-02-27",
+     "branch": "House",
+     "action": "House concurred"
+    },
+    {
+     "date": "2025-06-18",
+     "branch": "Joint",
+     "action": "Hearing rescheduled to 06/24/2025 from 01:00 PM-05:00 PM in A-2"
+    },
+    {
+     "date": "2026-02-19",
+     "branch": "Senate",
+     "action": "Reporting date extended to Tuesday March 31, 2026"
+    },
+    {
+     "date": "2026-04-30",
+     "branch": "Senate",
+     "action": "Reporting date extended to Friday July 31, 2026"
+    },
+    {
+     "date": "2026-07-31",
+     "branch": "Senate",
+     "action": "Accompanied a study order, see S3245"
+    }
+   ],
+   "topics": [
+    "autonomous-vehicles"
    ],
    "review": "candidate",
    "summary": null
